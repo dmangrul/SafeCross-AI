@@ -1,0 +1,29 @@
+variant: n
+pretrained: true
+task: detect
+weights: runs/vehicle_detector/mio_tcd_vehicle_full/weights/best.pt
+
+data:
+  yaml_path: data/processed/mio_tcd_yolo/data.yaml
+
+training:
+  epochs: 5
+  batch_size: 64
+  image_size: 640
+  output_dir: runs/vehicle_detector
+  run_name: mio_tcd_vehicle_full
+  device: cuda:0
+  workers: 4
+  patience: 5
+  cache: false
+
+predict:
+  weights: runs/vehicle_detector/mio_tcd_vehicle_full/weights/best.pt
+  image_size: 640
+  confidence: 0.25
+  iou: 0.7
+  device: null
+  save: false
+  output_dir: runs/vehicle_detector
+  run_name: predict
+

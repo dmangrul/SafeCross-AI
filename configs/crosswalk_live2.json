@@ -1,0 +1,25 @@
+{
+  "description": "Live SafeCross crosswalk calibration. Points are ordered top-left, top-right, bottom-right, bottom-left in the crosswalk ground plane.",
+  "image_points": [
+    [
+      169.639,
+      547.714
+    ],
+    [
+      493.494,
+      497.571
+    ],
+    [
+      1058.0,
+      558.0
+    ],
+    [
+      686.0,
+      608.0
+    ]
+  ],
+  "world_size": [
+    12.0,
+    3.5
+  ]
+}

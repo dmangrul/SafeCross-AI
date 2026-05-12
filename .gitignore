@@ -1,0 +1,8 @@
+sandbox/
+MIO-TCD-Localization-Data/
+.DS_Store
+__pycache__/
+*.py[cod]
+tmp/
+*.pt
+data/processed/

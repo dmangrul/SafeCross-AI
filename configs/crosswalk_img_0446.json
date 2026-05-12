@@ -1,0 +1,10 @@
+{
+  "description": "Initial hand-picked crosswalk quadrilateral for sample_videos/IMG_0446.mp4. Points are ordered top-left, top-right, bottom-right, bottom-left in the crosswalk ground plane.",
+  "image_points": [
+    [930.0, 690.0],
+    [1615.0, 930.0],
+    [1465.0, 1018.0],
+    [770.0, 780.0]
+  ],
+  "world_size": [12.0, 3.5]
+}
